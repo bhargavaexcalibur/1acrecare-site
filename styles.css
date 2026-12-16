@@ -1,4 +1,4 @@
-/* Ushodaya, sample landing page. Direction B "Clear". */
+/* 1acrecare website styles */
 :root{--teal:#0E4D55;--teal2:#16656F;--teal3:#0A3A40;--mist:#E7F0EE;--mist2:#F3F7F6;--coral:#E0705A;--coral2:#C95C47;--coral-ink:#B9503C;--blush:#FBEDE8;--ink:#10272B;--muted:#56686B;--line:#DCE6E4;--r:22px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -19,8 +19,8 @@ header{border-bottom:1px solid var(--line);background:#fff}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:80px}
 .mark{display:flex;align-items:center;gap:12px}
 .sq{width:40px;height:40px;border-radius:12px;background:var(--teal);display:grid;place-items:center;flex:none}
-.mark .name{font:700 22px/1 "Plus Jakarta Sans";color:var(--teal);letter-spacing:-.02em}
-.mark .name small{display:block;font:500 12px/1.3 "Plus Jakarta Sans";color:var(--muted);letter-spacing:0;margin-top:4px}
+.mark .name{font:700 22px/1 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--teal);letter-spacing:-.02em}
+.mark .name small{display:block;font:500 12px/1.3 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--muted);letter-spacing:0;margin-top:4px}
 .links{display:flex;gap:30px;font-size:15px;font-weight:500}
 .links a:hover{color:var(--teal2)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:14px;font-weight:600;font-size:15.5px;padding:15px 24px;border:0;font-family:inherit;cursor:pointer;transition:background .2s}
@@ -32,10 +32,10 @@ nav .btn.rose{background:var(--teal)}
 .hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-top:60px;padding-bottom:72px}
 .eyebrow{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 10px;font-size:13.5px;font-weight:600;color:var(--teal)}
 .eyebrow:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 4px var(--blush)}
-h1,h2{font-family:"Plus Jakarta Sans";font-weight:700;color:var(--ink);letter-spacing:-.035em}
+h1,h2{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;color:var(--ink);letter-spacing:-.035em}
 h1{font-size:58px;line-height:1.05;margin:20px 0 12px}
 h1 em,h2 em{font-style:normal;color:var(--teal2)}
-.te-line{font:500 20px/1.5 "Noto Sans Telugu";color:var(--teal);margin-bottom:18px}
+.te-line{font:500 20px/1.5 "Noto Sans Telugu",sans-serif;color:var(--teal);margin-bottom:18px}
 .lede{font-size:18px;color:var(--muted);max-width:520px}
 .ctas{display:flex;gap:12px;margin:30px 0 26px}
 .facts{display:flex;flex-wrap:wrap;gap:10px;list-style:none;font-size:14px;font-weight:500;color:var(--teal)}
@@ -60,7 +60,7 @@ h1 em,h2 em{font-style:normal;color:var(--teal2)}
 section.band{padding:92px 0}
 .paper{background:var(--mist2)}
 h2{font-size:42px;line-height:1.1}
-.kicker{font:500 17px/1.5 "Noto Sans Telugu";color:var(--coral-ink);margin-top:8px}
+.kicker{font:500 17px/1.5 "Noto Sans Telugu",sans-serif;color:var(--coral-ink);margin-top:8px}
 .shead{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:40px}
 .shead p{max-width:420px;color:var(--muted)}
 
@@ -71,15 +71,15 @@ h2{font-size:42px;line-height:1.1}
 .card:last-child h3{color:#fff}.card:last-child .t{color:#F4B9A9}.card:last-child p{color:#BFD6D3}.card:last-child .by{color:#fff}
 .card:last-child .ic{background:rgba(255,255,255,.12);color:#fff}
 .ic{width:48px;height:48px;border-radius:14px;background:var(--mist);color:var(--teal);display:grid;place-items:center;margin-bottom:18px}
-.card h3{font:700 17.5px/1.3 "Plus Jakarta Sans";letter-spacing:-.01em}
-.card .t{font:500 13.5px/1.5 "Noto Sans Telugu";color:var(--coral-ink);margin:4px 0 10px}
+.card h3{font:700 17.5px/1.3 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.01em}
+.card .t{font:500 13.5px/1.5 "Noto Sans Telugu",sans-serif;color:var(--coral-ink);margin:4px 0 10px}
 .card p{font-size:14.5px;color:var(--muted);line-height:1.55;flex:1}
 .card .by{margin-top:14px;font-size:13px;font-weight:600;color:var(--teal2)}
 
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;list-style:none;counter-reset:s}
 .steps li{background:var(--mist2);border-radius:var(--r);padding:30px 28px}
 .steps li:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--coral);color:#fff;font-weight:700;margin-bottom:18px}
-.steps h3{font:700 20px/1.25 "Plus Jakarta Sans";letter-spacing:-.015em;margin-bottom:8px}
+.steps h3{font:700 20px/1.25 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.015em;margin-bottom:8px}
 .steps p{color:var(--muted);font-size:15.5px}
 
 .chatsec{background:var(--teal);color:#D6E8E5;overflow:hidden}
@@ -134,7 +134,7 @@ h2{font-size:42px;line-height:1.1}
 .info li{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 18px}
 .info .k{width:110px;flex:none;color:var(--muted);font-size:14.5px;font-weight:500}
 .form{background:#fff;border:1px solid var(--line);border-radius:26px;padding:34px;box-shadow:0 20px 40px -30px rgba(14,77,85,.3)}
-.form h3{font:700 24px/1.2 "Plus Jakarta Sans";letter-spacing:-.02em;margin-bottom:20px}
+.form h3{font:700 24px/1.2 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.02em;margin-bottom:20px}
 .f{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .f label{display:block;font-size:13.5px;font-weight:600;color:var(--teal);margin-bottom:6px}
 .f .full{grid-column:1/-1}
@@ -219,7 +219,7 @@ footer .legal p+p{margin-top:8px}
 
 /* ---- 1acrecare layer on top of the clinic kit (above) ---- */
 :root{--teal:#0F2D4E;--teal2:#2563C4;--teal3:#0A1E35;--mist:#E9F0F8;--mist2:#F5F8FC;--coral:#2563C4;--coral2:#1D4FA0;--coral-ink:#1F57AD;--blush:#FAF3EA;--ink:#0E1B2C;--muted:#5A6678;--line:#DDE5EF}
-.mark .name{font:800 25px/1 "Plus Jakarta Sans";color:var(--teal);letter-spacing:-.03em}.mark .name>span{color:var(--teal2)}
+.mark .name{font:800 25px/1 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--teal);letter-spacing:-.03em}.mark .name>span{color:var(--teal2)}
 .mark .name small{font-weight:500;letter-spacing:0}
 nav .btn.rose{background:var(--coral)}
 .btn svg{flex:none}
@@ -237,8 +237,8 @@ h1{font-size:60px}
 /* who */
 .who{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .who li{border-top:3px solid var(--teal);background:var(--mist2);border-radius:0 0 18px 18px;padding:22px 22px 24px}
-.who h3{font:700 18.5px/1.3 "Plus Jakarta Sans";letter-spacing:-.01em}
-.who .t{font:500 13.5px/1.5 "Noto Sans Telugu";color:var(--coral-ink);margin:4px 0 10px}
+.who h3{font:700 18.5px/1.3 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.01em}
+.who .t{font:500 13.5px/1.5 "Noto Sans Telugu",sans-serif;color:var(--coral-ink);margin:4px 0 10px}
 .who p{font-size:14.5px;color:var(--muted)}
 /* how: 4 steps */
 .steps{grid-template-columns:repeat(4,1fr)}
@@ -260,7 +260,7 @@ h1{font-size:60px}
 .bnav em,.bbtn em{font-style:normal;background:#B4553F;color:#fff;border-radius:9px;padding:6px 11px;font-weight:600;font-size:12px}
 .bhero{display:grid;grid-template-columns:1.05fr 1fr;gap:18px;padding:22px;align-items:center;background:linear-gradient(180deg,#FBF6F1,#fff)}
 .bhero small{font-size:11.5px;font-weight:600;color:#B4553F}
-.bhero h4{font:700 27px/1.1 "Plus Jakarta Sans";letter-spacing:-.03em;margin:8px 0}
+.bhero h4{font:700 27px/1.1 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:-.03em;margin:8px 0}
 .bhero h4 span{color:#7A3B2E}
 .bhero p{font-size:14px;color:#7A3B2E}
 .bbtn{display:flex;gap:8px;margin-top:14px}.bbtn em.o{background:#F3E7E1;color:#7A3B2E}
