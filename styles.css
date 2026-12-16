@@ -464,3 +464,6 @@ h3{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+/* 1acrecare logo D (16-12-2026). Clear space = the dot's diameter on every side; horizontal logo never under 28 px tall */
+.mark .logo{display:block;height:34px;width:auto;margin:5px 0}
+.foot .mark .logo{height:56px;margin:0 0 24px}
