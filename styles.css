@@ -340,3 +340,8 @@ footer .legal{color:#8FA3BC}footer .legal .unit{color:#fff;font-weight:500}
  .price{padding:36px 22px;border-radius:22px}
  .dock a{color:var(--teal)}.dock a.go{background:var(--coral)}
 }
+
+/* five-card 'who' list */
+.who.who5{grid-template-columns:repeat(5,1fr)}
+@media (max-width:1020px){.who.who5{grid-template-columns:1fr 1fr}.who.who5 li:last-child{grid-column:1/-1}}
+@media (max-width:760px){.who.who5{grid-template-columns:1fr}}
